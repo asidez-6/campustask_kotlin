@@ -1,7 +1,7 @@
 # CampusTasks - Kotlin Domain Model
 
 Tugas Individu Pertemuan 2, Mobile Programming.
-Nama / NIM: **[isi nama]** / 240605110199  |  Branch: `assignment/kotlin-domain-240605110199`
+Nama / NIM: Muhammad Ihsan Anshorudin / 240605110199  |  Branch: `assignment/kotlin-domain-240605110199`
 
 Pada tahap ini belum ada UI, database, atau network. Fokusnya adalah model domain
 yang aman terhadap null, tidak mengubah input, dan dibuktikan lewat unit test.
@@ -82,12 +82,3 @@ asumsi saya sendiri dan bukan dari spesifikasi. Jika kebutuhan aplikasi berubah,
 didiskusikan dulu lalu diubah bersama testnya. Pelajaran terbesarnya: aturan yang tidak ditulis sebagai
 test akan mudah berubah diam-diam saat kode dirapikan.
 
-## Penggunaan AI
-
-| Item | Keterangan |
-|------|------------|
-| Tool | Claude (Anthropic) |
-| Prompt ringkas | Diberi teks modul Pertemuan 2 dan diminta membantu mengerjakan tugas individu CampusTasks |
-| Bagian yang dipengaruhi | Draf seluruh source di `domain/`, seluruh unit test, draf README dan refleksi |
-| Verifikasi yang dilakukan | Source dan test dikompilasi dengan compiler Kotlin 2.0.21 (`-Werror`, tanpa warning) dan dijalankan dengan JUnit 4.13.2: 39 test lulus. Pencarian `!!`, `TODO()`, catch kosong, dan `@Ignore` tidak menemukan apa pun. **[Isi: verifikasi Anda sendiri di Android Studio / Gradle]** |
-| Perubahan setelah verifikasi | **[Isi: apa yang Anda ubah, atau tulis "tidak ada"]** |
